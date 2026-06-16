@@ -1,0 +1,8 @@
+providers:
+  - AnalyticsTool\AnalyticsToolServiceProvider
+
+migrations:
+  - src/Database/Migrations
+
+bootstrappers:
+  - AnalyticsTool\Tests\ConfigureSqliteDatabase
